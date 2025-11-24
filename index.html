@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEB - Accueil</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header et menu */
+        header {
+            background: #004080;
+            color: #fff;
+            text-align: center;
+        }
+
+        nav {
+            padding: 15px 0;
+            background: #004080;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        /* Bannière */
+        .banner {
+            background: url('images/banner.jpg') no-repeat center center/cover;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        .banner h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+
+        .banner p {
+            font-size: 1.2em;
+            margin: 5px 0 0 0;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #004080;
+            margin-bottom: 20px;
+        }
+
+        /* Missions */
+        .missions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .mission {
+            flex: 1 1 300px;
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s;
+        }
+
+        .mission:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Boutons */
+        button,
+        .btn {
+            background: #004080;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        button:hover,
+        .btn:hover {
+            background: #0066cc;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="banner">
+            <h1>Bienvenue sur AEB</h1>
+            <p>Action Éducative de Bahani</p>
+        </div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="missions.html">Missions</a>
+            <a href="actualites.html">Actualités</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>À propos de l’association</h2>
+        <p>L’association AEB accompagne les jeunes de Bahani pour leur réussite scolaire et leur développement
+            personnel. Nous organisons des ateliers, des séances de soutien scolaire et des actions citoyennes pour
+            aider la communauté.</p>
+    </section>
+
+    <section>
+        <h2>Nos missions</h2>
+        <div class="missions">
+            <div class="mission">
+                <h3>Soutien scolaire</h3>
+                <p>Aide aux devoirs et révisions pour tous les niveaux.</p>
+                <button class="btn">Participer</button>
+            </div>
+            <div class="mission">
+                <h3>Ateliers numériques</h3>
+                <p>Initiation à l’informatique et ateliers pratiques pour les jeunes.</p>
+                <button class="btn">Participer</button>
+            </div>
+            <div class="mission">
+                <h3>Orientation</h3>
+                <p>Conseils post-collège et accompagnement dans le choix des études et carrières.</p>
+                <button class="btn">Participer</button>
+            </div>
+            <div class="mission">
+                <h3>Missions citoyennes</h3>
+                <p>Collectes de fournitures, nettoyage environnemental et événements communautaires.</p>
+                <button class="btn">Participer</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 AEB - Tous droits réservés | Partenaires : Écoles locales, Associations
+    </footer>
+
+</body>
+
+</html>
